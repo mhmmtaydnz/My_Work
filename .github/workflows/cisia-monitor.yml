@@ -1,0 +1,61 @@
+name: CISIA CEnT-S takvim izleyici
+
+on:
+  schedule:
+    # Her 15 dakikada bir başlar; her çalıştırma ~14 dakika boyunca
+    # sayfayı dakikada bir kontrol eder. Böylece pratikte dakikalık izleme olur.
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cisia-monitor
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Git kimliği
+        run: |
+          git config user.name "cisia-monitor-bot"
+          git config user.email "cisia-monitor-bot@users.noreply.github.com"
+
+      - name: Takvimi izle
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          # Sesli arama (CallMeBot). Secret tanımlı değilse arama atlanır.
+          CALLMEBOT_USER: ${{ secrets.CALLMEBOT_USER }}
+          # İsteğe bağlı ayarlar: Settings > Secrets and variables > Actions >
+          # Variables sekmesinden verilebilir. Boşsa varsayılanlar kullanılır
+          # (all, 5 dakika, tr-TR-Standard-A).
+          CALL_MODE: ${{ vars.CALL_MODE }}
+          CALL_COOLDOWN_MINUTES: ${{ vars.CALL_COOLDOWN_MINUTES }}
+          CALL_LANG: ${{ vars.CALL_LANG }}
+          LOOP_MINUTES: "14"
+          CHECK_INTERVAL: "60"
+          GIT_COMMIT: "1"
+          TZ: Europe/Istanbul
+        run: python monitor.py
+
+      # GitHub, 60 gün commit olmayan herkese açık depolarda zamanlanmış
+      # görevleri durdurur. Uzun süre değişiklik olmazsa boş bir commit atılır.
+      - name: Depoyu aktif tut
+        run: |
+          last=$(git log -1 --format=%ct)
+          now=$(date +%s)
+          if [ $(( (now - last) / 86400 )) -ge 45 ]; then
+            git pull --rebase -q || true
+            git commit --allow-empty -m "keepalive"
+            git push -q
+          fi
