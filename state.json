@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "FORMAT": "CENT@UNI",
+      "UNIVERSITY": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche",
+      "REGION / FOREIGN COUNTRY": "LAZIO",
+      "CITY": "ROMA",
+      "BOOKINGS DEADLINE": "11/12/2026",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
+      "DATE": "17/12/2026"
+    },
+    {
+      "FORMAT": "CENT@UNI",
+      "UNIVERSITY": "Universita' degli studi di Messina",
+      "REGION / FOREIGN COUNTRY": "SICILIA",
+      "CITY": "MESSINA",
+      "BOOKINGS DEADLINE": "11/12/2026",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
+      "DATE": "17/12/2026"
+    },
+    {
+      "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Sapienza Università di Roma",
+      "REGION / FOREIGN COUNTRY": "LAZIO",
+      "CITY": "ROMA",
+      "BOOKINGS DEADLINE": "11/12/2026",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
+      "DATE": "17/12/2026"
+    },
+    {
+      "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Politecnico di Milano",
+      "REGION / FOREIGN COUNTRY": "LOMBARDIA",
+      "CITY": "MILANO",
+      "BOOKINGS DEADLINE": "11/12/2026",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
+      "DATE": "17/12/2026"
+    },
+    {
+      "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Università Ca' Foscari Venezia",
+      "REGION / FOREIGN COUNTRY": "VENETO",
+      "CITY": "VENEZIA",
+      "BOOKINGS DEADLINE": "11/12/2026",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
+      "DATE": "17/12/2026"
+    },
+    {
+      "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Sapienza Università di Roma",
+      "REGION / FOREIGN COUNTRY": "LAZIO",
+      "CITY": "ROMA",
+      "BOOKINGS DEADLINE": "06/01/2027",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
+      "DATE": "12/01/2027"
+    },
+    {
+      "FORMAT": "CENT@UNI",
+      "UNIVERSITY": "Politecnico di Torino",
+      "REGION / FOREIGN COUNTRY": "PIEMONTE",
+      "CITY": "TORINO",
+      "BOOKINGS DEADLINE": "06/01/2027",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
+      "DATE": "12/01/2027"
+    }
+  ],
+  "note": "",
+  "consecutive_failures": 0,
+  "updated": "02.12.2026 19:41"
+}
