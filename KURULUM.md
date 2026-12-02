@@ -46,7 +46,7 @@ Bildirimin bir ekip grubuna da gitmesini isterseniz botu gruba ekleyin, grupta b
 2. Soldan **CISIA CEnT-S takvim izleyici** > **Run workflow** > **Run workflow**.
 3. Bir dakika içinde Telegram'a "✅ CISIA CEnT-S takvim izleme başladı" mesajı gelir.
 
-Bundan sonra sistem kendi kendine çalışır, başka bir şey yapmanıza gerek yoktur.
+Bundan sonra sistem kendi kendine çalışır, başka bir şey yapmanıza gerek yoktur. Her çalıştırma yaklaşık 50 dakika sürer ve biterken bir sonrakini kendisi başlatır.
 
 ## 6. Bildirimi yüksek sesli yapın
 
@@ -103,8 +103,9 @@ Notlar:
 
 ## Bilmeniz gerekenler
 
-- **Kontrol sıklığı:** Sayfa dakikada bir kontrol edilir. GitHub zamanlanmış görevleri yoğun saatlerde birkaç dakika geç başlatabildiği için nadiren kısa boşluklar olabilir.
+- **Kontrol sıklığı:** Sayfa dakikada bir kontrol edilir. Her çalıştırma yaklaşık 50 dakika izler ve biterken bir sonrakini başlatır; iki çalıştırma arasında bir dakikaya yakın boşluk olur.
+- **Çalıştığını kontrol etmek için:** Actions sayfasında en üstte sarı dönen (çalışan) bir satır olmalı ve yaklaşık 50 dakikada bir yeni satır eklenmeli. Arada görünen, birkaç saniye süren "Scheduled" satırları bekçidir: izleme zaten çalışıyorsa hiçbir şey yapmadan biter, çalışmıyorsa yeniden başlatır. GitHub bu zamanlanmış bekçiyi çok geç çalıştırabildiği için, en üstte çalışan satır yoksa beklemeden **Run workflow** ile elle başlatın.
 - **Mesaj örneği:** "🔄 Değişiklik: Politecnico di Torino (TORINO), CENT@UNI, sınav 12/01/2027. Kontenjan: --- → 40, Durum: NOT LONGER AVAILABLE → AVAILABLE"
 - **Sayfa okunamazsa:** Site art arda 10 kez okunamazsa (bakım, yapı değişikliği vb.) bir uyarı mesajı gelir; düzelince "yeniden okunabiliyor" mesajı gelir.
-- **Durdurmak için:** Actions > CISIA CEnT-S takvim izleyici > sağ üstteki **...** > **Disable workflow**.
+- **Durdurmak için:** Actions > CISIA CEnT-S takvim izleyici > sağ üstteki **...** > **Disable workflow**, ardından çalışan satırı açıp **Cancel workflow**. Yalnızca iptal etmek yetmez; bekçi izlemeyi yeniden başlatır. Yeniden açmak için **Enable workflow** ve **Run workflow**.
 - **Son durum:** Depodaki `state.json` dosyası tablonun son bilinen halini ve son sesli aramanın zamanını tutar.

@@ -1,23 +1,67 @@
 name: CISIA CEnT-S takvim izleyici
 
+# Nasıl çalışır:
+# - Her çalıştırma sayfayı yaklaşık 50 dakika boyunca dakikada bir kontrol eder,
+#   biterken bir sonrakini kendisi başlatır (zincir). Böylece izleme kesintisiz
+#   sürer ve GitHub'ın zamanlayıcısına bağlı kalmaz.
+# - GitHub zamanlanmış görevleri çok geç başlatabildiği veya hiç başlatmadığı
+#   için zamanlama yalnızca bekçi görevi görür: zincir bir sebeple koptuysa
+#   yeniden başlatır, zaten çalışıyorsa hiçbir şey yapmadan çıkar.
 on:
   schedule:
-    # Her 15 dakikada bir başlar; her çalıştırma ~14 dakika boyunca
-    # sayfayı dakikada bir kontrol eder. Böylece pratikte dakikalık izleme olur.
     - cron: "*/15 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      chained:
+        description: "Zincirin devamı (elle başlatırken işaretlemeyin)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
-
-concurrency:
-  group: cisia-monitor
-  cancel-in-progress: false
+  actions: write
 
 jobs:
-  watch:
+  # Zamanlanmış veya elle başlatılan çalıştırmalarda: başka bir izleme zaten
+  # sürüyorsa ikinciyi başlatma.
+  guard:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 3
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Başka izleme çalışıyor mu
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHAINED: ${{ inputs.chained }}
+        run: |
+          if [ "$CHAINED" = "true" ]; then
+            echo "Zincirin devamı, izleme başlıyor."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # Sorgu başarısız olursa izlemeyi yine de başlat (aynı anda iki izleme
+          # çalışmasını aşağıdaki concurrency ayarı zaten engeller).
+          active=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow cisia-monitor.yml \
+            --limit 30 --json databaseId,status \
+            --jq "[.[] | select(.status != \"completed\" and .databaseId != $GITHUB_RUN_ID)] | length") || active=0
+          if [ "${active:-0}" -gt 0 ]; then
+            echo "İzleme zaten çalışıyor ($active çalıştırma), bu çalıştırma atlandı."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Çalışan izleme yok, başlatılıyor."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  watch:
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    concurrency:
+      group: cisia-monitor
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
 
@@ -42,7 +86,7 @@ jobs:
           CALL_MODE: ${{ vars.CALL_MODE }}
           CALL_COOLDOWN_MINUTES: ${{ vars.CALL_COOLDOWN_MINUTES }}
           CALL_LANG: ${{ vars.CALL_LANG }}
-          LOOP_MINUTES: "14"
+          LOOP_MINUTES: "50"
           CHECK_INTERVAL: "60"
           GIT_COMMIT: "1"
           TZ: Europe/Istanbul
@@ -59,3 +103,23 @@ jobs:
             git commit --allow-empty -m "keepalive"
             git push -q
           fi
+
+      # Zincir: izleme hata verse bile bir sonraki çalıştırmayı başlat.
+      # Çalıştırma elle iptal edilirse başlatılmaz. Tamamen durdurmak için
+      # Actions sayfasından "Disable workflow" kullanılır.
+      - name: Sonraki izlemeyi başlat
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3 4 5; do
+            if gh workflow run cisia-monitor.yml --repo "$GITHUB_REPOSITORY" \
+                 --ref "$GITHUB_REF_NAME" -f chained=true; then
+              echo "Sonraki izleme başlatıldı."
+              exit 0
+            fi
+            echo "Başlatılamadı, yeniden denenecek ($i/5)."
+            sleep 15
+          done
+          echo "Sonraki izleme başlatılamadı; zamanlanmış bekçi yeniden başlatacak."
+          exit 1
