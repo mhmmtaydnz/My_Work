@@ -42,6 +42,16 @@
     },
     {
       "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Università degli studi di Padova",
+      "REGION / FOREIGN COUNTRY": "VENETO",
+      "CITY": "PADOVA",
+      "BOOKINGS DEADLINE": "11/12/2026",
+      "SEATS": "60",
+      "STATE": "AVAILABLE SEATS",
+      "DATE": "17/12/2026"
+    },
+    {
+      "FORMAT": "CENT@HOME",
       "UNIVERSITY": "Università Ca' Foscari Venezia",
       "REGION / FOREIGN COUNTRY": "VENETO",
       "CITY": "VENEZIA",
@@ -73,5 +83,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "03.12.2026 15:15"
+  "updated": "04.12.2026 16:20"
 }
