@@ -16,7 +16,7 @@
       "REGION / FOREIGN COUNTRY": "SICILIA",
       "CITY": "MESSINA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "3",
+      "SEATS": "1",
       "STATE": "AVAILABLE SEATS",
       "DATE": "17/12/2026"
     },
@@ -46,8 +46,8 @@
       "REGION / FOREIGN COUNTRY": "VENETO",
       "CITY": "PADOVA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "2",
+      "STATE": "AVAILABLE SEATS",
       "DATE": "17/12/2026"
     },
     {
@@ -86,12 +86,12 @@
       "REGION / FOREIGN COUNTRY": "UZBEKISTAN",
       "CITY": "TASHKENT",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "1",
-      "STATE": "AVAILABLE SEATS",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
       "DATE": "12/01/2027"
     }
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "09.12.2026 16:34"
+  "updated": "09.12.2026 16:49"
 }
