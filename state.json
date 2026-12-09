@@ -16,7 +16,7 @@
       "REGION / FOREIGN COUNTRY": "SICILIA",
       "CITY": "MESSINA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "1",
+      "SEATS": "2",
       "STATE": "AVAILABLE SEATS",
       "DATE": "17/12/2026"
     },
@@ -46,8 +46,8 @@
       "REGION / FOREIGN COUNTRY": "VENETO",
       "CITY": "PADOVA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "2",
-      "STATE": "AVAILABLE SEATS",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
       "DATE": "17/12/2026"
     },
     {
@@ -93,5 +93,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "09.12.2026 16:49"
+  "updated": "09.12.2026 17:04"
 }
