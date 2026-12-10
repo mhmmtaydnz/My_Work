@@ -96,12 +96,12 @@
       "REGION / FOREIGN COUNTRY": "UZBEKISTAN",
       "CITY": "TASHKENT",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "1",
-      "STATE": "AVAILABLE SEATS",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
       "DATE": "12/01/2027"
     }
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "10.12.2026 17:55"
+  "updated": "10.12.2026 18:10"
 }
