@@ -72,6 +72,16 @@
     },
     {
       "FORMAT": "CENT@UNI",
+      "UNIVERSITY": "Universita' Degli Studi di Trieste",
+      "REGION / FOREIGN COUNTRY": "FRIULI-VENEZIA GIULIA",
+      "CITY": "TRIESTE",
+      "BOOKINGS DEADLINE": "06/01/2027",
+      "SEATS": "33",
+      "STATE": "AVAILABLE SEATS",
+      "DATE": "12/01/2027"
+    },
+    {
+      "FORMAT": "CENT@UNI",
       "UNIVERSITY": "Politecnico di Torino",
       "REGION / FOREIGN COUNTRY": "PIEMONTE",
       "CITY": "TORINO",
@@ -93,5 +103,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "10.12.2026 16:40"
+  "updated": "10.12.2026 16:54"
 }
