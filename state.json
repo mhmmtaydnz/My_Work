@@ -16,8 +16,8 @@
       "REGION / FOREIGN COUNTRY": "SICILIA",
       "CITY": "MESSINA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "2",
-      "STATE": "AVAILABLE SEATS",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
       "DATE": "17/12/2026"
     },
     {
@@ -93,5 +93,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "10.12.2026 04:22"
+  "updated": "10.12.2026 09:53"
 }
