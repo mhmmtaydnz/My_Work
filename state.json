@@ -6,8 +6,8 @@
       "REGION / FOREIGN COUNTRY": "LAZIO",
       "CITY": "ROMA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "0",
+      "STATE": "BOOKINGS CLOSED",
       "DATE": "17/12/2026"
     },
     {
@@ -16,8 +16,8 @@
       "REGION / FOREIGN COUNTRY": "SICILIA",
       "CITY": "MESSINA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "0",
+      "STATE": "BOOKINGS CLOSED",
       "DATE": "17/12/2026"
     },
     {
@@ -26,8 +26,8 @@
       "REGION / FOREIGN COUNTRY": "LAZIO",
       "CITY": "ROMA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "0",
+      "STATE": "BOOKINGS CLOSED",
       "DATE": "17/12/2026"
     },
     {
@@ -36,8 +36,8 @@
       "REGION / FOREIGN COUNTRY": "LOMBARDIA",
       "CITY": "MILANO",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "0",
+      "STATE": "BOOKINGS CLOSED",
       "DATE": "17/12/2026"
     },
     {
@@ -46,8 +46,8 @@
       "REGION / FOREIGN COUNTRY": "VENETO",
       "CITY": "PADOVA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "0",
+      "STATE": "BOOKINGS CLOSED",
       "DATE": "17/12/2026"
     },
     {
@@ -56,8 +56,8 @@
       "REGION / FOREIGN COUNTRY": "VENETO",
       "CITY": "VENEZIA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "0",
+      "STATE": "BOOKINGS CLOSED",
       "DATE": "17/12/2026"
     },
     {
@@ -103,5 +103,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "10.12.2026 21:26"
+  "updated": "11.12.2026 16:02"
 }
