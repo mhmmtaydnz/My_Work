@@ -76,8 +76,8 @@
       "REGION / FOREIGN COUNTRY": "FRIULI-VENEZIA GIULIA",
       "CITY": "TRIESTE",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "---",
-      "STATE": "NOT BOOKABLE",
+      "SEATS": "23",
+      "STATE": "AVAILABLE SEATS",
       "DATE": "12/01/2027"
     },
     {
@@ -103,5 +103,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "11.12.2026 16:02"
+  "updated": "14.12.2026 19:32"
 }
