@@ -56,7 +56,7 @@
       "REGION / FOREIGN COUNTRY": "VENETO",
       "CITY": "VENEZIA",
       "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "0",
+      "SEATS": "1",
       "STATE": "BOOKINGS CLOSED",
       "DATE": "17/12/2026"
     },
@@ -113,5 +113,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "17.12.2026 18:43"
+  "updated": "17.12.2026 19:12"
 }
