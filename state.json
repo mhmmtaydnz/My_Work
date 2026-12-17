@@ -1,66 +1,6 @@
 {
   "rows": [
     {
-      "FORMAT": "CENT@UNI",
-      "UNIVERSITY": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche",
-      "REGION / FOREIGN COUNTRY": "LAZIO",
-      "CITY": "ROMA",
-      "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "0",
-      "STATE": "BOOKINGS CLOSED",
-      "DATE": "17/12/2026"
-    },
-    {
-      "FORMAT": "CENT@UNI",
-      "UNIVERSITY": "Universita' degli studi di Messina",
-      "REGION / FOREIGN COUNTRY": "SICILIA",
-      "CITY": "MESSINA",
-      "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "0",
-      "STATE": "BOOKINGS CLOSED",
-      "DATE": "17/12/2026"
-    },
-    {
-      "FORMAT": "CENT@HOME",
-      "UNIVERSITY": "Sapienza Università di Roma",
-      "REGION / FOREIGN COUNTRY": "LAZIO",
-      "CITY": "ROMA",
-      "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "9",
-      "STATE": "BOOKINGS CLOSED",
-      "DATE": "17/12/2026"
-    },
-    {
-      "FORMAT": "CENT@HOME",
-      "UNIVERSITY": "Politecnico di Milano",
-      "REGION / FOREIGN COUNTRY": "LOMBARDIA",
-      "CITY": "MILANO",
-      "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "23",
-      "STATE": "BOOKINGS CLOSED",
-      "DATE": "17/12/2026"
-    },
-    {
-      "FORMAT": "CENT@HOME",
-      "UNIVERSITY": "Università degli studi di Padova",
-      "REGION / FOREIGN COUNTRY": "VENETO",
-      "CITY": "PADOVA",
-      "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "0",
-      "STATE": "BOOKINGS CLOSED",
-      "DATE": "17/12/2026"
-    },
-    {
-      "FORMAT": "CENT@HOME",
-      "UNIVERSITY": "Università Ca' Foscari Venezia",
-      "REGION / FOREIGN COUNTRY": "VENETO",
-      "CITY": "VENEZIA",
-      "BOOKINGS DEADLINE": "11/12/2026",
-      "SEATS": "1",
-      "STATE": "BOOKINGS CLOSED",
-      "DATE": "17/12/2026"
-    },
-    {
       "FORMAT": "CENT@HOME",
       "UNIVERSITY": "Sapienza Università di Roma",
       "REGION / FOREIGN COUNTRY": "LAZIO",
@@ -113,5 +53,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "17.12.2026 20:58"
+  "updated": "18.12.2026 02:13"
 }
