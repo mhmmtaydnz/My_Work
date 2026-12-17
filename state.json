@@ -66,8 +66,8 @@
       "REGION / FOREIGN COUNTRY": "LAZIO",
       "CITY": "ROMA",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "96",
+      "STATE": "AVAILABLE SEATS",
       "DATE": "12/01/2027"
     },
     {
@@ -113,5 +113,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "16.12.2026 14:09"
+  "updated": "17.12.2026 13:42"
 }
