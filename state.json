@@ -66,8 +66,8 @@
       "REGION / FOREIGN COUNTRY": "LAZIO",
       "CITY": "ROMA",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "96",
-      "STATE": "AVAILABLE SEATS",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
       "DATE": "12/01/2027"
     },
     {
@@ -96,8 +96,8 @@
       "REGION / FOREIGN COUNTRY": "PIEMONTE",
       "CITY": "TORINO",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "1",
+      "STATE": "AVAILABLE SEATS",
       "DATE": "12/01/2027"
     },
     {
@@ -106,12 +106,12 @@
       "REGION / FOREIGN COUNTRY": "UZBEKISTAN",
       "CITY": "TASHKENT",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "1",
+      "STATE": "AVAILABLE SEATS",
       "DATE": "12/01/2027"
     }
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "17.12.2026 13:42"
+  "updated": "17.12.2026 13:57"
 }
