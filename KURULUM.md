@@ -1,6 +1,6 @@
 # CISIA CEnT-S Takvim İzleyici: Kurulum
 
-Sistem, https://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese sayfasındaki tabloyu dakikada bir kontrol eder. Yeni tarih eklenmesi, bir tarihin kaldırılması veya herhangi bir hücrenin (durum, kontenjan, son kayıt tarihi vb.) değişmesi durumunda Telegram'a mesaj gönderir. Mesajı kaçırmamak için bildirimi yüksek sesli yapmanız önerilir (6. adım). İsterseniz mesaja ek olarak Telegram üzerinden sesli arama da denenebilir (7. adım). Ücretsizdir ve bilgisayarınızdan bağımsız çalışır.
+Sistem, https://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese sayfasındaki tabloyu 30 saniyede bir kontrol eder. Yeni tarih eklenmesi, bir tarihin kaldırılması veya herhangi bir hücrenin (durum, kontenjan, son kayıt tarihi vb.) değişmesi durumunda Telegram'a mesaj gönderir. Mesajı kaçırmamak için bildirimi yüksek sesli yapmanız önerilir (6. adım). İsterseniz mesaja ek olarak Telegram üzerinden sesli arama da denenebilir (7. adım). Ücretsizdir ve bilgisayarınızdan bağımsız çalışır.
 
 Kurulum yaklaşık 15 dakika sürer.
 
@@ -97,13 +97,13 @@ Notlar:
 - **iOS'ta ses sorunu:** iPhone'da Telegram araması gelip açıldığı halde okunan sesin duyulmaması bilinen bir hatadır (CallMeBot ve Telegram iOS uygulaması kaynaklı). Arama yine de çalar, yani uyarı işlevini görür; ayrıntıyı Telegram mesajından okuyabilirsiniz. Sesi mutlaka duymak isterseniz aramayı Android cihazda veya bilgisayardaki Telegram'da açmayı deneyin.
 - "İzleme başladı" mesajında ve "sayfa okunamadı" uyarılarında arama yapılmaz, yalnızca gerçek tablo değişikliklerinde aranırsınız.
 - Okunan metin en fazla 256 karakterdir. Birden fazla değişiklik varsa sayısı söylenir ve sığdığı kadarı okunur, tamamı Telegram mesajındadır.
-- CallMeBot ücretsiz ve üçüncü taraf bir servistir. Yoğun olduğunda aramayı atlar (deneme adresinde "Error: FLOOD - Too many users making calls" yazısı çıkar). Sistem bu durumda aramayı 10 dakika boyunca dakikada bir yeniden dener; yine de arama gecikebilir veya hiç gelmeyebilir. Asıl bildirim her zaman Telegram mesajıdır.
+- CallMeBot ücretsiz ve üçüncü taraf bir servistir. Yoğun olduğunda aramayı atlar (deneme adresinde "Error: FLOOD - Too many users making calls" yazısı çıkar). Sistem bu durumda aramayı 10 dakika boyunca her kontrolde yeniden dener; yine de arama gecikebilir veya hiç gelmeyebilir. Asıl bildirim her zaman Telegram mesajıdır.
 - Deneme adresinde "User not authorized" yazısı çıkarsa bu bölümün 1. maddesindeki izin verilmemiştir. "UserID:-1" çıkarsa CallMeBot hesabı telefon numarasından bulamamıştır; numara yerine kullanıcı adı (`@kullaniciadi`) kullanın.
 - Aramayı kapatmak için `CALLMEBOT_USER` secret'ını silmeniz yeterlidir.
 
 ## Bilmeniz gerekenler
 
-- **Kontrol sıklığı:** Sayfa dakikada bir kontrol edilir. Her çalıştırma yaklaşık 50 dakika izler ve biterken bir sonrakini başlatır; iki çalıştırma arasında bir dakikaya yakın boşluk olur.
+- **Kontrol sıklığı:** Sayfa 30 saniyede bir kontrol edilir (`cisia-monitor.yml` içindeki `CHECK_INTERVAL`). CISIA tabloyu yaklaşık 15 dakikada bir güncellediği için daha sık kontrol etmek ek kazanç sağlamaz. Her çalıştırma yaklaşık 50 dakika izler ve biterken bir sonrakini başlatır; iki çalıştırma arasında bir dakikaya yakın boşluk olur.
 - **Çalıştığını kontrol etmek için:** Actions sayfasında en üstte sarı dönen (çalışan) bir satır olmalı ve yaklaşık 50 dakikada bir yeni satır eklenmeli. Arada görünen, birkaç saniye süren "Scheduled" satırları bekçidir: izleme zaten çalışıyorsa hiçbir şey yapmadan biter, çalışmıyorsa yeniden başlatır. GitHub bu zamanlanmış bekçiyi çok geç çalıştırabildiği için, en üstte çalışan satır yoksa beklemeden **Run workflow** ile elle başlatın.
 - **Mesaj örneği:** "🔄 Değişiklik: Politecnico di Torino (TORINO), CENT@UNI, sınav 12/01/2027. Kontenjan: --- → 40, Durum: NOT LONGER AVAILABLE → AVAILABLE"
 - **Sayfa okunamazsa:** Site art arda 10 kez okunamazsa (bakım, yapı değişikliği vb.) bir uyarı mesajı gelir; düzelince "yeniden okunabiliyor" mesajı gelir.

@@ -1,7 +1,7 @@
 name: CISIA CEnT-S takvim izleyici
 
 # Nasıl çalışır:
-# - Her çalıştırma sayfayı yaklaşık 50 dakika boyunca dakikada bir kontrol eder,
+# - Her çalıştırma sayfayı yaklaşık 50 dakika boyunca 30 saniyede bir kontrol eder,
 #   biterken bir sonrakini kendisi başlatır (zincir). Böylece izleme kesintisiz
 #   sürer ve GitHub'ın zamanlayıcısına bağlı kalmaz.
 # - GitHub zamanlanmış görevleri çok geç başlatabildiği veya hiç başlatmadığı
@@ -87,7 +87,7 @@ jobs:
           CALL_COOLDOWN_MINUTES: ${{ vars.CALL_COOLDOWN_MINUTES }}
           CALL_LANG: ${{ vars.CALL_LANG }}
           LOOP_MINUTES: "50"
-          CHECK_INTERVAL: "60"
+          CHECK_INTERVAL: "30"
           GIT_COMMIT: "1"
           TZ: Europe/Istanbul
         run: python monitor.py
