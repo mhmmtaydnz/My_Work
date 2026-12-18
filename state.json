@@ -21,6 +21,16 @@
       "DATE": "12/01/2027"
     },
     {
+      "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Università degli studi di Brescia",
+      "REGION / FOREIGN COUNTRY": "LOMBARDIA",
+      "CITY": "BRESCIA",
+      "BOOKINGS DEADLINE": "06/01/2027",
+      "SEATS": "28",
+      "STATE": "AVAILABLE SEATS",
+      "DATE": "12/01/2027"
+    },
+    {
       "FORMAT": "CENT@UNI",
       "UNIVERSITY": "Universita' Degli Studi di Trieste",
       "REGION / FOREIGN COUNTRY": "FRIULI-VENEZIA GIULIA",
@@ -53,5 +63,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "18.12.2026 02:13"
+  "updated": "18.12.2026 10:44"
 }
