@@ -26,8 +26,8 @@
       "REGION / FOREIGN COUNTRY": "LOMBARDIA",
       "CITY": "BRESCIA",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "28",
-      "STATE": "AVAILABLE SEATS",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
       "DATE": "12/01/2027"
     },
     {
@@ -63,5 +63,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "18.12.2026 10:44"
+  "updated": "18.12.2026 10:59"
 }
