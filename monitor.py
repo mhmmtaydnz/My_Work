@@ -208,7 +208,7 @@ def row_key(row):
 # --------------------------------------------------------------------------- #
 def describe(row):
     parts = [
-        f"<b>{esc(row.get('UNIVERSITY', '?'))}</b> ({esc(row.get('CITY', ''))})",
+        f"<b>{esc(row.get('REGION / FOREIGN COUNTRY', '?'))}</b> ({esc(row.get('CITY', ''))})",
         f"{esc(row.get('FORMAT', ''))}, sınav {esc(row.get('DATE', ''))}, "
         f"son kayıt {esc(row.get('BOOKINGS DEADLINE', ''))}",
         f"Kontenjan: {esc(row.get('SEATS', ''))}, Durum: <b>{esc(row.get('STATE', ''))}</b>",
@@ -260,7 +260,7 @@ def diff(old_rows, new_rows, old_note, new_note):
                         "row": r,
                         "changes": changes,
                         "msg": "🔄 <b>Değişiklik</b>\n"
-                        f"<b>{esc(r.get('UNIVERSITY', '?'))}</b> ({esc(r.get('CITY', ''))}), "
+                        f"<b>{esc(r.get('REGION / FOREIGN COUNTRY', '?'))}</b> ({esc(r.get('CITY', ''))}), "
                         f"{esc(r.get('FORMAT', ''))}, sınav {esc(r.get('DATE', ''))}\n"
                         + "\n".join(lines),
                     }

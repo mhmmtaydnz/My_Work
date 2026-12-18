@@ -105,7 +105,7 @@ Notlar:
 
 - **Kontrol sıklığı:** Sayfa 30 saniyede bir kontrol edilir (`cisia-monitor.yml` içindeki `CHECK_INTERVAL`). CISIA tabloyu yaklaşık 15 dakikada bir güncellediği için daha sık kontrol etmek ek kazanç sağlamaz. Her çalıştırma yaklaşık 50 dakika izler ve biterken bir sonrakini başlatır; iki çalıştırma arasında bir dakikaya yakın boşluk olur.
 - **Çalıştığını kontrol etmek için:** Actions sayfasında en üstte sarı dönen (çalışan) bir satır olmalı ve yaklaşık 50 dakikada bir yeni satır eklenmeli. Arada görünen, birkaç saniye süren "Scheduled" satırları bekçidir: izleme zaten çalışıyorsa hiçbir şey yapmadan biter, çalışmıyorsa yeniden başlatır. GitHub bu zamanlanmış bekçiyi çok geç çalıştırabildiği için, en üstte çalışan satır yoksa beklemeden **Run workflow** ile elle başlatın.
-- **Mesaj örneği:** "🔄 Değişiklik: Politecnico di Torino (TORINO), CENT@UNI, sınav 12/01/2027. Kontenjan: --- → 40, Durum: NOT LONGER AVAILABLE → AVAILABLE"
+- **Mesaj örneği:** "🔄 Değişiklik: PIEMONTE (TORINO), CENT@UNI, sınav 12/01/2027. Kontenjan: --- → 40, Durum: NOT LONGER AVAILABLE → AVAILABLE"
 - **Sayfa okunamazsa:** Site art arda 10 kez okunamazsa (bakım, yapı değişikliği vb.) bir uyarı mesajı gelir; düzelince "yeniden okunabiliyor" mesajı gelir.
 - **Durdurmak için:** Actions > CISIA CEnT-S takvim izleyici > sağ üstteki **...** > **Disable workflow**, ardından çalışan satırı açıp **Cancel workflow**. Yalnızca iptal etmek yetmez; bekçi izlemeyi yeniden başlatır. Yeniden açmak için **Enable workflow** ve **Run workflow**.
 - **Son durum:** Depodaki `state.json` dosyası tablonun son bilinen halini ve son sesli aramanın zamanını tutar.
