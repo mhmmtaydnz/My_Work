@@ -31,6 +31,16 @@
       "DATE": "12/01/2027"
     },
     {
+      "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Università Ca' Foscari Venezia",
+      "REGION / FOREIGN COUNTRY": "VENETO",
+      "CITY": "VENEZIA",
+      "BOOKINGS DEADLINE": "06/01/2027",
+      "SEATS": "120",
+      "STATE": "AVAILABLE SEATS",
+      "DATE": "12/01/2027"
+    },
+    {
       "FORMAT": "CENT@UNI",
       "UNIVERSITY": "Universita' Degli Studi di Trieste",
       "REGION / FOREIGN COUNTRY": "FRIULI-VENEZIA GIULIA",
@@ -63,5 +73,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "18.12.2026 10:59"
+  "updated": "21.12.2026 12:29"
 }
