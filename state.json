@@ -42,6 +42,16 @@
     },
     {
       "FORMAT": "CENT@UNI",
+      "UNIVERSITY": "Università Degli Studi Di Napoli Federico II",
+      "REGION / FOREIGN COUNTRY": "CAMPANIA",
+      "CITY": "NAPOLI",
+      "BOOKINGS DEADLINE": "06/01/2027",
+      "SEATS": "30",
+      "STATE": "AVAILABLE SEATS",
+      "DATE": "12/01/2027"
+    },
+    {
+      "FORMAT": "CENT@UNI",
       "UNIVERSITY": "Universita' Degli Studi di Trieste",
       "REGION / FOREIGN COUNTRY": "FRIULI-VENEZIA GIULIA",
       "CITY": "TRIESTE",
@@ -73,5 +83,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "21.12.2026 13:14"
+  "updated": "21.12.2026 17:30"
 }
