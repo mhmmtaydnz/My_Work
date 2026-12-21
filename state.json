@@ -46,8 +46,8 @@
       "REGION / FOREIGN COUNTRY": "CAMPANIA",
       "CITY": "NAPOLI",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "6",
+      "STATE": "AVAILABLE SEATS",
       "DATE": "12/01/2027"
     },
     {
@@ -83,5 +83,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "21.12.2026 18:00"
+  "updated": "21.12.2026 18:15"
 }
