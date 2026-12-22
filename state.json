@@ -22,6 +22,16 @@
     },
     {
       "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Università degli studi di Padova",
+      "REGION / FOREIGN COUNTRY": "VENETO",
+      "CITY": "PADOVA",
+      "BOOKINGS DEADLINE": "06/01/2027",
+      "SEATS": "48",
+      "STATE": "AVAILABLE SEATS",
+      "DATE": "12/01/2027"
+    },
+    {
+      "FORMAT": "CENT@HOME",
       "UNIVERSITY": "Università degli studi di Brescia",
       "REGION / FOREIGN COUNTRY": "LOMBARDIA",
       "CITY": "BRESCIA",
@@ -46,8 +56,8 @@
       "REGION / FOREIGN COUNTRY": "CAMPANIA",
       "CITY": "NAPOLI",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "1",
+      "STATE": "AVAILABLE SEATS",
       "DATE": "12/01/2027"
     },
     {
@@ -56,8 +66,8 @@
       "REGION / FOREIGN COUNTRY": "FRIULI-VENEZIA GIULIA",
       "CITY": "TRIESTE",
       "BOOKINGS DEADLINE": "06/01/2027",
-      "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "SEATS": "1",
+      "STATE": "AVAILABLE SEATS",
       "DATE": "12/01/2027"
     },
     {
@@ -83,5 +93,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "22.12.2026 12:49"
+  "updated": "22.12.2026 16:20"
 }
