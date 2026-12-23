@@ -2,6 +2,16 @@
   "rows": [
     {
       "FORMAT": "CENT@HOME",
+      "UNIVERSITY": "Università degli studi della Campania",
+      "REGION / FOREIGN COUNTRY": "CAMPANIA",
+      "CITY": "CASERTA",
+      "BOOKINGS DEADLINE": "06/01/2027",
+      "SEATS": "---",
+      "STATE": "NOT LONGER AVAILABLE",
+      "DATE": "12/01/2027"
+    },
+    {
+      "FORMAT": "CENT@HOME",
       "UNIVERSITY": "Sapienza Università di Roma",
       "REGION / FOREIGN COUNTRY": "LAZIO",
       "CITY": "ROMA",
@@ -93,5 +103,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "23.12.2026 15:09"
+  "updated": "23.12.2026 16:25"
 }
