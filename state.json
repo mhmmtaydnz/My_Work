@@ -27,7 +27,7 @@
       "CITY": "PADOVA",
       "BOOKINGS DEADLINE": "06/01/2027",
       "SEATS": "---",
-      "STATE": "NOT LONGER AVAILABLE",
+      "STATE": "NOT BOOKABLE",
       "DATE": "12/01/2027"
     },
     {
@@ -93,5 +93,5 @@
   ],
   "note": "",
   "consecutive_failures": 0,
-  "updated": "22.12.2026 17:35"
+  "updated": "23.12.2026 14:55"
 }
